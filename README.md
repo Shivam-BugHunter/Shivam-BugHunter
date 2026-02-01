@@ -1,4 +1,10 @@
-## Hi there 👋
+Hii I am Shivam Mishra
+
+- 💻 Interested in web development and modern technologies  
+- 🌱 Currently learning JavaScript, MERN stack, and DevOps fundamentals  
+- 🛠️ I believe in learning by building real projects  
+- 🚀 Constantly improving, one step at a time  
+
 
 <!--
 **Shivam-BugHunter/Shivam-BugHunter** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
